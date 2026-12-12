@@ -1,0 +1,28 @@
+{
+  "accessed": "2026-12-11",
+  "sources": {
+    "bank": {
+      "page": "https://commons.wikimedia.org/wiki/File:National_Bank_of_New_Zealand_Building,_Whanganui.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/National_Bank_of_New_Zealand_Building%2C_Whanganui.jpg",
+      "author": "Tom Ackroyd (Quilt Phase)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "date": "2020-07-12"
+    },
+    "cash": {
+      "page": "https://commons.wikimedia.org/wiki/File:United_States_one_dollar_bill,_obverse.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/United_States_one_dollar_bill%2C_obverse.jpg",
+      "author": "United States government; Commons scan contributor unspecified",
+      "license": "Public domain (PD US money)",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-money",
+      "date": "2003 series banknote; scan upload 2023"
+    }
+  },
+  "originals": "All other raster drawings, layouts and animation created specifically for MKG. No third-party GIFs downloaded.",
+  "typography": {
+    "family": "Arial",
+    "style": "Bold",
+    "system_font_file": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+    "note": "All added raster text rendered using genuine system Arial Bold. Font software is not redistributed. Custom bitmap glyphs removed."
+  }
+}

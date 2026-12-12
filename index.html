@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Offshore Capital International. Jurisdiction services, private account certificates and international fee planning.">
+  <title>OFFSHORE CAPITAL INTERNATIONAL :: Public money. Private banking.</title>
+  <link rel="icon" href="assets/globe.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site" id="top">
+    <div class="utility"><span>FRIDAY, DECEMBER 09, 2005 • INTERNATIONAL ACCOUNT SERVICES</span><span><a href="#directory">Site map</a> | <a href="#help">Help desk</a> | <a href="#calculator">Fee schedule</a></span></div>
+    <header class="masthead">
+      <img class="island" src="assets/island.jpg" alt="Island coastline and palm trees" width="960" height="174">
+       <div class="brand"><img src="assets/globe-spin-64.gif" alt="" width="58" height="58"><div><span class="brand-name">OFFSHORE <span>CAPITAL</span></span><span class="international">INTERNATIONAL</span></div></div>
+      <div class="slogan">PUBLIC MONEY.<br><strong>PRIVATE BANKING.</strong><small>International account services. Individual attention.</small></div>
+      <a class="burst" href="#open-account"><span>FREE<br>OFFSHORE<br>ACCOUNT <b>$$$</b></span></a>
+      <div class="mast-bottom"><span>INDEPENDENT SINCE 2005</span><span>WORLDWIDE SERVICE • PERSONAL ATTENTION</span></div>
+    </header>
+    <nav class="main-nav" aria-label="Main navigation"><a href="#welcome">HOME</a><a href="#jurisdictions">JURISDICTIONS</a><a href="#open-account">OPEN ACCOUNT</a><a href="#calculator">FEE CALCULATOR</a><a href="#help">FAQ / SUPPORT</a></nav>
+    <div class="ticker"><b>SERVICE UPDATE &gt;&gt;</b><span>NO CREDIT CHECK • SIX INTERNATIONAL JURISDICTIONS • STANDARD, GOLD &amp; PLATINUM SERVICES • ONLINE ACCOUNT CERTIFICATES</span></div>
+    <div class="columns">
+      <aside class="left-column">
+        <section class="panel account-panel">
+          <h2>Member services</h2>
+          <div class="panel-content"><div class="secure-line"><span aria-hidden="true">▣</span> SECURE MEMBER AREA</div><p>Access our account services.</p><a class="big-link" href="#open-account">» Open your offshore account</a><a class="small-link" href="#account-result">» Account status</a><p class="tiny">Jurisdiction selection.<br>Individual service options.</p></div>
+        </section>
+        <section class="panel">
+          <h2>Offshore destinations</h2>
+          <ul class="destination-list">
+            <li><a href="#jurisdictions" data-jurisdiction="null">North Meridian</a><span>NEW!</span></li>
+            <li><a href="#jurisdictions" data-jurisdiction="paperwork">Port Victoria</a></li>
+            <li><a href="#jurisdictions" data-jurisdiction="caymant">Atlantic International Zone</a></li>
+            <li><a href="#jurisdictions" data-jurisdiction="bermuda">Westhaven</a></li>
+            <li><a href="#jurisdictions" data-jurisdiction="republic">Saint Aurelia</a></li>
+            <li><a href="#jurisdictions" data-jurisdiction="float">Coral Coast</a></li>
+          </ul>
+          <div class="panel-foot">Six jurisdictions. Three service levels.</div>
+        </section>
+        <a href="#calculator" class="cash-ad"><img src="assets/cash-pile-180x100.jpg" alt="Dollar notes" width="180" height="100"><strong>COMPETITIVE<br>SERVICE FEES</strong><span>Compare our jurisdiction packages.</span></a>
+        <section class="panel news"><h2>Company news</h2><div class="panel-content"><p><time>09.12.2005</time><br><a href="#jurisdictions">North Meridian added to our jurisdiction directory.</a></p><p><time>01.12.2005</time><br><a href="#help">Updated online account service information.</a></p><p><time>21.11.2005</time><br><a href="#calculator">Annual service fee schedule now available.</a></p></div></section>
+        <div class="sidebar-note">Recommended screen resolution:<br><b>1024 × 768</b><br>Available around the clock.</div>
+      </aside>
+      <main>
+        <section class="panel welcome" id="welcome">
+          <h1>International offshore account services</h1>
+          <div class="panel-content">
+            <p class="intro"><b>International services. Clearly structured.</b> Select a jurisdiction and service level that meet your account requirements.</p>
+            <p>Offshore Capital International provides jurisdiction selection, account certificates and transparent service fee comparisons across six international locations. Review the available packages and manage your selections through our online account workspace.</p>
+            <div class="selling-points"><span>✓ NO CREDIT CHECK</span><span>✓ INSTANT ACCOUNT SETUP</span><span>✓ 100% SECURE*</span></div>
+          </div>
+        </section>
+        <a class="period-banner" href="#open-account"><img src="assets/banner-offshore-468x60.gif" alt="Free offshore account — international account services" width="468" height="60"></a>
+        <section class="panel catalog" id="jurisdictions">
+          <h2>Compare offshore jurisdictions <span>JURISDICTION DIRECTORY</span></h2>
+          <div class="filter-row"><label for="region-filter">Show:</label><select id="region-filter"><option value="all">All jurisdictions</option><option value="ocean">Maritime jurisdictions</option><option value="abstract">Regional jurisdictions</option><option value="budget">Under $100 / year</option></select><button id="clear-comparison" type="button">Reset</button></div>
+          <div class="table-wrap"><table>
+            <caption>Setup and annual service fees in USD. Select up to three to compare.</caption>
+            <thead><tr><th scope="col">Compare</th><th scope="col">Jurisdiction</th><th scope="col">Setup</th><th scope="col">Annual</th></tr></thead>
+            <tbody id="jurisdiction-rows">
+              <tr><td colspan="4">Enable JavaScript to explore the jurisdiction catalog.</td></tr>
+            </tbody>
+          </table></div>
+          <div class="comparison-bar"><button class="orange-button" id="compare-button" type="button">COMPARE SELECTED »</button><span id="selection-count">0 / 3 selected</span></div>
+          <div id="comparison-result" class="comparison-result" aria-live="polite">Select up to 3 jurisdictions to compare service fees and features.</div>
+        </section>
+        <section class="panel open-account" id="open-account">
+          <h2>Open your offshore account <span>NO CREDIT CHECK!</span></h2>
+          <div class="panel-content">
+            <p class="form-intro"><b>Account registration</b><br>Choose your jurisdiction and preferred level of service.</p>
+            <form id="account-form">
+              <div class="form-row"><label for="account-jurisdiction">1. Your jurisdiction</label><select id="account-jurisdiction" name="jurisdiction"><option value="null">North Meridian</option><option value="paperwork">Port Victoria</option><option value="caymant">Atlantic International Zone</option><option value="bermuda">Westhaven</option><option value="republic">Saint Aurelia</option><option value="float">Coral Coast</option></select></div>
+              <div class="form-row"><label for="account-tier">2. Service level</label><select id="account-tier" name="tier"><option value="standard">Standard — essential services</option><option value="gold">Gold — extended services</option><option value="platinum">Platinum — comprehensive services</option></select></div>
+              <div class="form-actions"><button class="orange-button" type="submit">CREATE FREE ACCOUNT »</button><button type="reset">Reset</button></div>
+            </form>
+            <div id="account-result" class="account-result" role="status">Your account certificate will appear here.</div>
+          </div>
+        </section>
+        <section class="panel" id="calculator">
+          <h2>Offshore fee estimator <span>SERVICE FEE PLANNING</span></h2>
+          <div class="panel-content">
+            <p>Calculate setup and annual maintenance costs for your preferred jurisdiction. Compare service levels and plan your offshore arrangements.</p>
+            <form id="calculator-form">
+              <div class="form-row"><label for="fee-jurisdiction">Jurisdiction</label><select id="fee-jurisdiction"></select></div>
+              <div class="form-row"><label for="fee-tier">Account tier</label><select id="fee-tier"><option value="standard">Standard (+$0 / year)</option><option value="gold">Gold (+$75 / year)</option><option value="platinum">Platinum (+$200 / year)</option></select></div>
+              <div class="form-row"><label for="fee-years">Service period</label><select id="fee-years"><option value="1">1 year</option><option value="2">2 years</option><option value="3">3 years</option><option value="5">5 years</option><option value="10">10 years</option></select></div>
+              <div class="form-actions"><button type="submit" class="blue-button">CALCULATE »</button><button type="reset">Reset</button></div>
+            </form>
+            <output id="fee-result" class="fee-result" aria-live="polite"></output>
+          </div>
+        </section>
+        <section class="panel faq" id="help"><h2>Frequently asked questions</h2><div class="panel-content">
+          <details><summary>How do I open an account?</summary><p>Choose a jurisdiction and service level, then issue your account certificate from the account workspace.</p></details>
+          <details><summary>Where are my selections stored?</summary><p>Your selections remain in this browser session. Reloading the page clears your account certificate.</p></details>
+          <details><summary>What is included in the account workspace?</summary><p>Explore jurisdiction packages, compare annual fees and issue your personal account certificate. No personal details are required.</p></details>
+          <details><summary>How are annual service fees calculated?</summary><p>The estimate includes the jurisdiction setup fee plus annual maintenance and any service-level supplement for the selected period.</p></details>
+        </div></section>
+      </main>
+      <aside class="right-column">
+        <section class="panel stats"><h2>Offshore at a glance</h2><div class="panel-content"><div class="online"><span></span> SYSTEM: OPERATIONAL</div><dl><dt>Available jurisdictions</dt><dd>6</dd><dt>Credit check fee</dt><dd>$0.00</dd><dt>Service levels</dt><dd>3</dd><dt>Online access</dt><dd>24 / 7</dd></dl><div class="stats-date">International account services.</div></div></section>
+        <div class="guarantee"><div class="seal">100%<small>SECURE*</small></div><b>YOUR PRIVACY<br>IS OUR POLICY</b><p>*Your selections stay<br>in your browser session.</p></div>
+        <section class="panel"><h2>Annual service supplements</h2><div class="panel-content rates"><div><b>STANDARD</b><span>$0.00</span></div><div><b>GOLD</b><span>$75.00</span></div><div><b>PLATINUM</b><span>$200.00</span></div><p class="tiny">In addition to jurisdiction fees.</p></div></section>
+        <a class="gold-ad" href="#open-account"><span>GOLD SERVICES</span><img src="assets/globe.png" width="58" height="58" alt=""><b>INTERNATIONAL<br>ACCOUNT<br>SERVICES.</b><small>Select your service level »</small></a>
+        <section class="panel testimonials"><h2>Service commitments</h2><div class="panel-content"><p>Clearly structured fees.</p><b>Transparent comparisons</b><small>Setup and annual costs shown separately.</small><hr><p>Individual service selection.</p><b>Three account tiers</b><small>Standard, Gold and Platinum.</small></div></section>
+        <div class="badges"><img src="assets/secure.gif" width="88" height="31" alt="Secure access / private service"><img src="assets/palms.png" width="88" height="31" alt="Online service, 24-hour access"><img src="assets/badge-mkg-88x31.gif" width="88" height="31" alt="MKG web 24/7"></div>
+        <div class="visitor-counter">YOU ARE VISITOR<br><span>0 0 0 0 2 7</span><small>International service since 2005.</small></div>
+      </aside>
+    </div>
+    <div class="bottom-banner"><b>INTERNATIONAL ACCOUNT SERVICES.</b><span>Compare available jurisdictions.</span><a href="#open-account">OPEN YOUR OFFSHORE ACCOUNT »</a></div>
+    <footer>
+      <div class="contact-details" style="padding:4px;font-size:12px;line-height:1.4;overflow-wrap:anywhere"><b>CALL</b> <a href="tel:+74958322433">+7 (495) 832-2433 (call)</a><br><b>EMAIL</b> <a href="mailto:clerk@mytishchi-capital.group">clerk@mytishchi-capital.group</a></div>
+      <div id="directory" class="network"><b>GROUP NETWORK ::</b><a data-site="easycash" href="/sites/easycash/">Easy Cash</a><a data-site="private" href="/sites/private/">Private</a><a data-site="offshore" href="/sites/offshore/" aria-current="page">Offshore</a><a data-site="debt" href="/sites/debt/">Debt</a><a data-site="bankrotstvo" href="/sites/bankrotstvo/">Bankrotstvo</a><a data-site="decrypt" href="/sites/decrypt/">Decrypt</a><a data-site="gov" href="/sites/gov/">Gov</a></div>
+      <div class="copyright"><span>© 2005 Offshore Capital International. All rights reserved.</span><a href="#top">↑ Back to top</a></div>
+    </footer>
+  </div>
+</body>
+</html>
